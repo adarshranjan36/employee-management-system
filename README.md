@@ -217,25 +217,9 @@ You can test these endpoints using Swagger:
 
 `http://localhost:8000/docs`
 
-## 5. Push the Project to GitHub
 
-Run these commands from the main project folder:
 
-```cmd
-git init
-git add .
-git status
-git commit -m "Initial Employee Management System"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your GitHub repository URL.
-
-Before pushing, check that `.env`, `venv`, and `node_modules` are not included. Never upload database credentials to GitHub.
-
-## 6. Docker (Without Docker Compose)
+## 6. Docker 
 
 Build and run the containers from the project root. Make sure Docker Desktop is running and `backend/.env` contains your AWS RDS connection string.
 
