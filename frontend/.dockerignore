@@ -1,0 +1,15 @@
+# Never send local environment files into the image build.
+# (A local .env with VITE_API_URL=http://localhost:8000 would break the production build.)
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+.git
+.gitignore
+.idea/
+.vscode/
+Dockerfile
+.dockerignore
+npm-debug.log*
